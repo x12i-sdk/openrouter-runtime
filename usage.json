@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "package": "@x12i/openrouter-runtime",
+  "packageVersion": "2.2.1",
+  "npmUrl": "https://www.npmjs.com/package/@x12i/openrouter-runtime",
+  "usageRepository": "https://github.com/x12i-sdk/openrouter-runtime",
+  "sourceRepository": null,
+  "sourceCommit": null,
+  "sourcePackageDirectory": null,
+  "example": {
+    "title": "Load the package and list exports",
+    "entrypoint": "src/index.mjs",
+    "command": "npm start",
+    "requiresCredentials": false,
+    "validation": "pending",
+    "isolatedInstallation": true
+  },
+  "npmPackages": [
+    "@x12i/openrouter-runtime"
+  ],
+  "publisher": "x12i-wire-agent"
+}
